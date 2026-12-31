@@ -1,0 +1,10 @@
+{
+ "id": "nothing",
+ "name": "Nothing",
+ "button": "Proceed",
+ "disclaimer": [
+  "● ● ● Read before you remove.",
+  "Nothing extra is the goal. Nothing working is not. Removing or restricting apps can break features, lose data or affect restarts, and Undo has limits. Back up first.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

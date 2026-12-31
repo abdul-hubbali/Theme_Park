@@ -1,0 +1,3 @@
+:root:root[data-skin="miui"] { --bg: #f7f7f7; --accent: #1765e8; --accent-dark: #1765e8; --accent-soft: color-mix(in srgb, #1765e8 12%, transparent); --on-accent: #fff; --radius: 18px; --radius-sm: 14px; }
+:root:root[data-skin="miui"][data-theme="dark"] { --bg: #0d0d0d; --surface: #1c1c1e; --surface-soft: #1c1c1e; --field: #1c1c1e; --accent: #70a5ff; --accent-dark: #70a5ff; --on-accent: #06101f; }
+:root:root[data-skin="miui"] body { font-family: "MiSans", "Lexend", system-ui, sans-serif; }

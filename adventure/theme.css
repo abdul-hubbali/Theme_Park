@@ -1,0 +1,10 @@
+:root:root[data-skin="adventure"] { --bg: #dcefd9; --surface: #fffdf2; --surface-soft: #f4f0dc; --field: #fffdf2; --rule: #2f3b4c; --accent: #2d5da8; --accent-dark: #234a87; --accent-soft: #dbe8fb; --on-accent: #fff; --radius: 10px; --radius-sm: 6px; }
+:root:root[data-skin="adventure"][data-theme="dark"] { --bg: #101a24; --surface: #1b2836; --surface-soft: #223244; --field: #1b2836; --rule: #8fa7bd; --accent: #8fc0ff; --accent-dark: #b0d2ff; --accent-soft: #24405f; --on-accent: #07111c; }
+:root:root[data-skin="adventure"] body { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+:root:root[data-skin="adventure"] :is(.card, .group, .gate) { border: 3px solid var(--rule); box-shadow: 4px 4px 0 var(--rule); }
+:root:root[data-skin="adventure"] .btn { border: 2px solid var(--rule); }
+:root:root[data-skin="adventure"] .step.active::before { content: "▶ "; }
+:root:root[data-skin="adventure"] .item + .item { border-top: 2px dotted var(--rule); }
+:root:root[data-skin="adventure"] .item input[type=checkbox][data-select] { width: 40px; height: 24px; border: 2px solid var(--rule); border-radius: 6px; background: linear-gradient(var(--rule), var(--rule)) 3px 50% / 14px 14px no-repeat; }
+:root:root[data-skin="adventure"] .item input[type=checkbox][data-select]:checked { background: linear-gradient(var(--on-accent), var(--on-accent)) calc(100% - 3px) 50% / 14px 14px no-repeat var(--accent); }
+:root:root[data-skin="adventure"] .footer { border: 3px solid var(--rule); box-shadow: 4px 4px 0 var(--rule); }

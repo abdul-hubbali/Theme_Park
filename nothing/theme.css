@@ -1,0 +1,9 @@
+@font-face { font-family: "Doto"; font-weight: 800; font-display: swap; src: url("doto.woff2") format("woff2"); }
+:root:root[data-skin="nothing"] { --bg: #f0f0ee; --surface: #fff; --surface-soft: #f6f6f4; --field: #fff; --rule: #d8d8d4; --accent: #0e0e0e; --accent-dark: #333336; --accent-soft: rgba(14,14,14,.07); --on-accent: #fff; --radius: 24px; --radius-sm: 16px; --dot: #c9c9c5; }
+:root:root[data-skin="nothing"][data-theme="dark"] { --bg: #000; --surface: #141414; --surface-soft: #1b1b1c; --field: #1b1b1c; --rule: #333336; --accent: #f4f4f2; --accent-dark: #d6d6d4; --accent-soft: rgba(244,244,242,.1); --on-accent: #0e0e0e; --dot: #2a2a2c; }
+:root:root[data-skin="nothing"] body { background: radial-gradient(var(--dot) 1px, transparent 1.5px) 0 0 / 16px 16px var(--bg); }
+:root:root[data-skin="nothing"] :is(h1, .step .num) { font-family: "Doto", ui-monospace, monospace; font-weight: 800; }
+:root:root[data-skin="nothing"] :is(.btn, .segmented, .segmented button, .step) { border-radius: 999px; }
+:root:root[data-skin="nothing"] .step.active::before { content: ""; width: 8px; height: 8px; margin-right: 8px; border-radius: 4px; background: #d71921; }
+:root:root[data-skin="nothing"] #panel-connect .card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 20px 24px; }
+:root:root[data-skin="nothing"] .item input[type=checkbox][data-select]:checked { background: radial-gradient(circle 8px at 29px 50%, var(--on-accent) 98%, transparent) var(--accent); }

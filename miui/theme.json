@@ -1,0 +1,10 @@
+{
+ "id": "miui",
+ "name": "MIUI",
+ "button": "Accept the risk",
+ "disclaimer": [
+  "⟨ ! ⟩ Security check",
+  "Risk detected: a human with a cleanup list. Removing or restricting apps may break features, erase data or cause startup problems. Undo has limits. Back up your phone before proceeding.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

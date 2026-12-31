@@ -1,0 +1,10 @@
+{
+ "id": "glass",
+ "name": "Glass",
+ "button": "I see the risks",
+ "disclaimer": [
+  "◇ Handle with care ◇",
+  "Let’s be transparent: removing, disabling or restricting apps can break things. Some data can’t be restored. Back up your phone and take a clear look at every selection.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

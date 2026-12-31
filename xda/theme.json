@@ -1,0 +1,10 @@
+{
+ "id": "xda",
+ "name": "XDA-inspired",
+ "button": "I’ve read the thread",
+ "disclaimer": [
+  "▣ [WARNING] Read the first post before flashing opinions ▣",
+  "This tool removes, disables or restricts apps through ADB. Features may break, app data may be lost and your phone may have startup trouble. Undo can’t restore everything. Make a backup first, and read your selections before you post “help, urgent”.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

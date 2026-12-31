@@ -1,0 +1,4 @@
+:root:root[data-skin="claude"] { --bg: #faf9f5; --surface: #fff; --surface-soft: #f0eee6; --field: #fff; --rule: #dedbd0; --accent: #a84b2f; --accent-dark: #8c3d25; --accent-soft: #f5e3dc; --on-accent: #fff; --radius: 14px; --radius-sm: 8px; }
+:root:root[data-skin="claude"][data-theme="dark"] { --bg: #262624; --surface: #30302e; --surface-soft: #393937; --field: #30302e; --rule: #4d4c48; --accent: #e59577; --accent-dark: #e59577; --accent-soft: #4a342c; --on-accent: #2a130a; }
+:root:root[data-skin="claude"] body { font-family: system-ui, sans-serif; }
+:root:root[data-skin="claude"] :is(h1, h2, h3) { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }

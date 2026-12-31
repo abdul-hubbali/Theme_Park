@@ -1,0 +1,10 @@
+{
+ "id": "github",
+ "name": "GitHub-inspired",
+ "button": "Approve changes",
+ "disclaimer": [
+  "⎇ Review changes before you merge ⎇",
+  "This tool removes, disables or restricts apps through ADB. Features may break, app data may be lost and your phone may have startup trouble. Not every change can be reverted. Back up your phone and review each selection before applying it.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

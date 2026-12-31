@@ -1,0 +1,94 @@
+{
+ "themes": [
+  {
+   "id": "adventure",
+   "name": "Adventure",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "claude",
+   "name": "Claude-inspired",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "github",
+   "name": "GitHub-inspired",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "glass",
+   "name": "Glass",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "kawaii",
+   "name": "Kawaii",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "material",
+   "name": "Material You",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "miui",
+   "name": "MIUI",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "nothing",
+   "name": "Nothing",
+   "files": [
+    "DOTO-LICENSE.txt",
+    "doto.woff2",
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "oneui",
+   "name": "One UI",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "quest",
+   "name": "Quest",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  },
+  {
+   "id": "xda",
+   "name": "XDA-inspired",
+   "files": [
+    "theme.css",
+    "theme.json"
+   ]
+  }
+ ]
+}

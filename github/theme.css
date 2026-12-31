@@ -1,0 +1,4 @@
+:root:root[data-skin="github"] { --bg: #f6f8fa; --surface: #fff; --surface-soft: #f0f3f6; --field: #fff; --rule: #d1d9e0; --accent: #0969da; --accent-dark: #0757b5; --accent-soft: #ddf4ff; --on-accent: #fff; --radius: 6px; --radius-sm: 6px; }
+:root:root[data-skin="github"][data-theme="dark"] { --bg: #0d1117; --surface: #151b23; --surface-soft: #212830; --field: #0d1117; --rule: #3d444d; --accent: #58a6ff; --accent-dark: #58a6ff; --accent-soft: #142c4a; --on-accent: #04152b; }
+:root:root[data-skin="github"] body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, sans-serif; }
+:root:root[data-skin="github"] .btn.primary { background: #1f7a35; border-color: #1f7a35; color: #fff; }
