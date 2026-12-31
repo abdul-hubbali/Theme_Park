@@ -1,0 +1,7 @@
+:root:root[data-skin="quest"] { --bg: #e9dfc0; --surface: #f8f1da; --surface-soft: #efe6c8; --field: #f8f1da; --rule: #8a6d1d; --accent: #2f5d3a; --accent-dark: #24482d; --accent-soft: #dfe6c8; --on-accent: #f8f1da; --radius: 14px; --radius-sm: 8px; }
+:root:root[data-skin="quest"][data-theme="dark"] { --bg: #101a14; --surface: #1a2a20; --surface-soft: #22362a; --field: #1a2a20; --rule: #b99a45; --accent: #8fcf9a; --accent-dark: #addfb5; --accent-soft: #2a4634; --on-accent: #0d1a12; }
+:root:root[data-skin="quest"] body { font-family: Georgia, "Times New Roman", serif; }
+:root:root[data-skin="quest"] :is(.card, .group, .gate) { border: 4px double var(--rule); }
+:root:root[data-skin="quest"] .btn { border: 2px solid var(--rule); }
+:root:root[data-skin="quest"] .step.active::before { content: "◆ "; }
+:root:root[data-skin="quest"] .footer { border: 4px double var(--rule); }

@@ -1,0 +1,4 @@
+:root:root[data-skin="xda"] { --bg: #eef0f3; --surface: #fff; --surface-soft: #e4e7ec; --field: #fff; --rule: #c3c9d2; --accent: #a84e00; --accent-dark: #8a4000; --accent-soft: #fdebd7; --on-accent: #fff; --radius: 4px; --radius-sm: 3px; }
+:root:root[data-skin="xda"][data-theme="dark"] { --bg: #16191e; --surface: #21262d; --surface-soft: #2a3039; --field: #21262d; --rule: #454e5b; --accent: #ffa047; --accent-dark: #ffa047; --accent-soft: #433021; --on-accent: #241200; }
+:root:root[data-skin="xda"] body { font-family: Verdana, "Segoe UI", system-ui, sans-serif; }
+:root:root[data-skin="xda"] :is(.card, .group, .gate) { border-top: 3px solid var(--accent); }

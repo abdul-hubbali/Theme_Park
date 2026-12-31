@@ -1,0 +1,10 @@
+{
+ "id": "material",
+ "name": "Material You",
+ "button": "I’ve read this",
+ "disclaimer": [
+  "◆ ● ▲ Your phone, your choices",
+  "You decide what stays. Some choices have side effects: broken features, lost app data or a phone that misbehaves after restarting. Save a backup and look over your picks before applying them.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

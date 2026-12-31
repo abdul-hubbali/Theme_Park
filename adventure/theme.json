@@ -1,0 +1,10 @@
+{
+ "id": "adventure",
+ "name": "Adventure",
+ "button": "Begin the expedition",
+ "disclaimer": [
+  "⸸ ═══ Danger ahead, explorer! ═══ ⸸",
+  "Beyond this point lie mysterious system apps. Remove the wrong one and features may vanish, data may be lost or your phone may not finish its journey back from a restart. Your Undo map doesn’t show every path home. Pack a backup.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

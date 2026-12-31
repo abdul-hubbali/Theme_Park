@@ -1,0 +1,4 @@
+:root:root[data-skin="material"] { --bg: #f5fbf4; --accent: #2e6a4a; --accent-dark: #2e6a4a; --accent-soft: color-mix(in srgb, #2e6a4a 12%, transparent); --on-accent: #fff; --radius: 24px; --radius-sm: 16px; }
+:root:root[data-skin="material"][data-theme="dark"] { --bg: #0f1511; --surface: #1b211d; --surface-soft: #1b211d; --field: #1b211d; --accent: #8fd6ad; --accent-dark: #8fd6ad; --on-accent: #06101f; }
+:root:root[data-skin="material"] body { font-family: "Roboto Flex", Roboto, system-ui, sans-serif; }
+:root:root[data-skin="material"] :is(.btn, .segmented, .segmented button, .step) { border-radius: 999px; }

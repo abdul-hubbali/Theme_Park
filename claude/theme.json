@@ -1,0 +1,11 @@
+{
+ "id": "claude",
+ "name": "Claude-inspired",
+ "button": "I understand, let’s continue",
+ "disclaimer": [
+  "✻ Before we start, one honest note",
+  "This tool uses ADB to remove, disable or restrict apps on your phone. Most changes can be undone, but not all of them. A downloaded app loses its data when removed, and other changes can still break features or stop your phone starting properly.",
+  "I’d suggest backing up first and reading each item before you approve it. If you’re not sure what an app does, leaving it alone is a perfectly good choice.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "id": "oneui",
+ "name": "One UI",
+ "button": "Got it",
+ "disclaimer": [
+  "◖ Take care of your phone ◗",
+  "You’re about to tidy up your phone. Some apps do more than their names suggest, so removing or disabling them may affect other features. Deleted app data may not come back. Back up first, then check your selections.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}

@@ -1,0 +1,4 @@
+:root:root[data-skin="oneui"] { --bg: #f2f2f4; --accent: #0b66d8; --accent-dark: #0b66d8; --accent-soft: color-mix(in srgb, #0b66d8 12%, transparent); --on-accent: #fff; --radius: 26px; --radius-sm: 16px; }
+:root:root[data-skin="oneui"][data-theme="dark"] { --bg: #000; --surface: #1b1b1d; --surface-soft: #1b1b1d; --field: #1b1b1d; --accent: #6aa8ff; --accent-dark: #6aa8ff; --on-accent: #06101f; }
+:root:root[data-skin="oneui"] body { font-family: "SamsungOne", system-ui, sans-serif; }
+:root:root[data-skin="oneui"] :is(.btn, .segmented, .segmented button, .step) { border-radius: 999px; }

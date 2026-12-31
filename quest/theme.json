@@ -1,0 +1,12 @@
+{
+ "id": "quest",
+ "name": "Quest",
+ "button": "Accept quest",
+ "disclaimer": [
+  "▸▸ New quest: The Bloatware Purge [Lv. ??]",
+  "Difficulty: depends on what you tick.",
+  "Possible penalties: broken features, lost app data, startup trouble.",
+  "Save point: make a backup now. Undo is not an extra life for everything.",
+  "This tool is provided with no warranty. To the fullest extent permitted by law, the maintainers are not responsible for damage, data loss or broken features."
+ ]
+}
